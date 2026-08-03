@@ -172,8 +172,8 @@ rag-project/
 - [x] Vector embedding generation with Ollama
 - [x] ChromaDB persistent storage
 - [x] RAG-based Q&A with context retrieval
-- [ ] PDF document support
-- [ ] Multi-page document processing
+- [x] PDF document support
+- [x] Multi-page document processing
 - [ ] Frontend UI (React / Next.js)
 - [ ] Conversation memory & chat history
 - [ ] Support for multiple LLM models
